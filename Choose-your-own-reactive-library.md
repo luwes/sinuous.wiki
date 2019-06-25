@@ -1,4 +1,4 @@
-Sinuous can work with any observable library that provides a `subscribe`, `root`, `sample`, `cleanup` API methods.
+Sinuous can work with any observable library that provides a `subscribe`, `root`, `sample` and `cleanup` API method.
 
 ### Example with [Sinuous Observable](./packages/sinuous/observable) ([Codesandbox](https://codesandbox.io/s/j4vm9yow89))
 
